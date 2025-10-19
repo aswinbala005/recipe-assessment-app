@@ -1,0 +1,55 @@
+# ===================================================================
+# General
+# ===================================================================
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE / Editor specific files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS-generated files
+.DS_Store
+
+# ===================================================================
+# Python / Backend
+# ===================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Python Virtual Environment
+.venv/
+venv/
+env/
+
+# Database files
+*.sqlite3
+*.db
+
+# ===================================================================
+# Node.js / Frontend
+# ===================================================================
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
